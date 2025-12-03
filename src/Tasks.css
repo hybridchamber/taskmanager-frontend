@@ -1,0 +1,179 @@
+/* PAGE BACKGROUND */
+.tasks-container {
+  min-height: 100vh;
+  background: #e8f5e9;
+  padding: 30px;
+  animation: fadeIn 0.7s ease;
+}
+
+/* HEADER */
+.tasks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.tasks-header h2 {
+  color: #1b5e20;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.logout-btn {
+  background: #c62828;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.logout-btn:hover {
+  background: #8e1919;
+  transform: scale(1.05);
+}
+
+/* CREATE TASK CARD */
+.task-form-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  max-width: 600px;
+  margin: 0 auto 25px auto;
+  box-shadow: 0 8px 25px rgba(0, 80, 40, 0.15);
+  animation: fadeUp 0.7s ease;
+}
+
+.task-form-card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #2e7d32;
+}
+
+/* FORM INPUTS */
+.task-input {
+  width: 96%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1.5px solid #b6e1c7;
+  font-size: 15px;
+  outline: none;
+  text-align: center;   /* <-- Fix placeholder alignment */
+  transition: 0.3s;
+}
+
+.task-input:focus {
+  border-color: #43a047;
+  box-shadow: 0 0 5px rgba(67, 160, 71, 0.4);
+}
+
+/* ADD BUTTON */
+.add-btn {
+  width: 100%;
+  padding: 12px;
+  background: #43a047;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.25s;
+  box-shadow: 0 5px 12px rgba(67, 160, 71, 0.35);
+}
+
+.add-btn:hover {
+  background: #2e7d32;
+  transform: scale(1.03);
+}
+
+/* TASK LIST */
+.task-list {
+  list-style: none;
+  padding: 0;
+  max-width: 650px;
+  margin: auto;
+}
+
+/* TASK CARD ITEM */
+.task-item {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 15px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+  animation: fadeUp 0.5s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-desc {
+  margin: 6px 0 0 0;
+  color: #5f5f5f;
+  font-size: 14px;
+}
+
+/* COMPLETED TASK */
+.task-done {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.check-icon {
+  font-size: 22px;
+  color: #2e7d32;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+/* ACTION BUTTONS */
+.task-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.complete-btn {
+  background: #4caf50;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.complete-btn:hover {
+  background: #2e7d32;
+}
+
+.delete-btn {
+  background: #e53935;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #b71c1c;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
